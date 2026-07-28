@@ -1,9 +1,12 @@
 {
-  "redirects": [
+  "rewrites": [
     {
-      "source": "/(.*)",
-      "destination": "https://books.stratiscape.com/bookcase/vueic",
-      "permanent": false
+      "source": "/",
+      "destination": "https://books.stratiscape.com/bookcase/vueic"
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://books.stratiscape.com/:path*"
     }
   ]
 }
