@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://books.stratiscape.com/bookcase/vueic",
+      "permanent": false
+    }
+  ]
+}
